@@ -87,7 +87,7 @@ Free public SMS receiving websites share numbers publicly. Google blocks these n
 - Codes sent to public numbers can be intercepted by other users
 - These services are unreliable -- numbers go offline frequently
 
-A [virtual number for Gmail verification](https://1001sms.com/gmail?ref=P38AB) from a dedicated service provides a private number that is not shared with other users, resulting in significantly higher success rates.
+A [virtual number for Gmail verification](https://1001sms.com/google?ref=P38AB) from a dedicated service provides a private number that is not shared with other users, resulting in significantly higher success rates.
 
 ---
 
@@ -208,7 +208,7 @@ Many users need more than one Gmail address. Here is how to manage multiple acco
 
 ### Verification for Each Account
 
-Each new Gmail account requires its own verification. You cannot reuse the same phone number for many accounts (Google limits reuse to approximately 2-4 accounts per number). For multiple accounts, obtain separate virtual numbers from a [temporary phone number service](https://1001sms.com/gmail?ref=P38AB) for each.
+Each new Gmail account requires its own verification. You cannot reuse the same phone number for many accounts (Google limits reuse to approximately 2-4 accounts per number). For multiple accounts, obtain separate virtual numbers from a [temporary phone number service](https://1001sms.com/google?ref=P38AB) for each.
 
 ---
 
@@ -395,7 +395,7 @@ Google may disable accounts that:
 - Show immediate spam-like behavior (mass emailing)
 - Were created from heavily abused IP ranges
 
-If your account is disabled in error, use the Google account recovery form to appeal. For your next attempt, [get a virtual number for email verification](https://1001sms.com/gmail?ref=P38AB) and create the account from a clean residential connection.
+If your account is disabled in error, use the Google account recovery form to appeal. For your next attempt, [get a virtual number for email verification](https://1001sms.com/google?ref=P38AB) and create the account from a clean residential connection.
 
 ### 2FA Setup Fails
 
